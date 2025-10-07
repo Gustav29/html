@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hola mundo</title>
+    <meta name="description" content=" esta es la descripcion que muestra el buscador">
+   <link rel="icon" href="img/icono1.png" type="image/png">   <!--type="image/x-icon" -->
+    
+</head>
+<body>
+
+  <!-- comentario -->
+
+     <ol>
+       <li><a href="#marcado-de-texto">Marcado de texto</a></li>
+       <li><a href="#listas"> listas</a></li>
+       <li><a href="#tablas">tablas</a></li>
+       <li><a href="#imagen">imagen</a></li>
+       <li><a href="#video">video</a></li>
+     </ol>
+
+    
+
+    <hr>
+      <h2 class="titulos secundarios" id="marcado-de-texto">Marcado de texto</h2>
+    <hr>
+    <h1 class="titulos secundarios"> Encabezado de nivel 1</h1>
+    <p> solo debe haber un encabezado de nivel 1</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Saepe veritatis sequi, error molestias voluptatem magnam consequatur quis odio itaque. Eveniet quod dolor ratione aut error eligendi voluptatem iste necessitatibus eum!</p>
+    <h2 class="titulos secundarios" id="encabezado-2">hay encavezados de nivel 2 </h2>
+    <h6>hasta nivel 6</h6>
+
+    <p> <b>negrita</b> <strong> texto poderoso</strong> <i>cursiva</i>  <u>subrayado</u> <mark>resaltado</mark>  <br>  H <sub>2</sub>O </p>
+    <hr>
+    <h2 id="listas">Listas</h2>
+    <hr>
+      <h3>listas ordenadas</h3>
+      <ol type="1" start="4">
+        <li>uno</li>
+        <li>dos</li>
+        <li>tres</li>
+      </ol>
+
+      <h3>listas desordenadas</h3>
+      <ul type="square">
+        <li>naranja</li>
+        <li>pera</li>
+        <li>manzana</li>
+      </ul>
+
+      <hr>
+      <h3 id="tablas">Tablas</h3>
+      <hr>
+      <style>
+        table,tr,th,td{
+            border: 1px solid;
+            border-collapse: collapse;
+        }
+      </style>
+       <table>
+        <tr>
+            <th>nombre</th>
+            <th>apellido</th>
+            <th>edad</th>
+        </tr>
+        <tr>
+            <td rowspan="2">juan</td>
+            <td>lopez</td>
+            <td>23</td>
+        </tr>
+        <tr>
+            <td>diego</td>
+            <td>lopez</td>
+            <td>19</td>
+        </tr>
+        <tr>
+            <td colspan="2">dario</td>
+            <td>lopez</td>
+            <td>14</td>
+        </tr>
+       </table>
+
+       <hr>
+       <h3 id="imagen">imagenes</h3>
+       <hr>
+       <img src="img/img1.jpg" alt="texto altenativo">
+
+       <hr>
+       <h3 id="video">video</h3>
+       <hr>
+       <video src="img/video.mp4" width="600"  autoplay muted loop ></video>
+
+       <h2>contenedores </h2>
+
+       <div style="background-color: aqua;height: 300px;width: 500px;"><p>contenedor tipo bloque <span style="color: blue;">contenedor tipo linea</span></p></div>
+
+       
+   
+</body>
+</html>
